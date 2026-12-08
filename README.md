@@ -61,7 +61,7 @@ Depois, abra `http://localhost:8000` no navegador.
 ## Contato
 
 - **LinkedIn:** [linkedin.com/in/wagnergomessilva](https://www.linkedin.com/in/wagnergomessilva/)
-- **E-mail:** disponível na seção [Contato](https://wagner-go.github.io/#contato) do site
+- **E-mail:** wagnergomes.gerente@gmail.com
 
 ---
 
