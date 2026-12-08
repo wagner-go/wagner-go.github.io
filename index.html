@@ -14,12 +14,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <!--
-    Estatísticas de visita (opcional, grátis): crie uma conta em https://www.goatcounter.com,
-    troque SEU-CODIGO pelo código da conta e apague as marcas de comentário da linha abaixo.
-    Veja no README como mandar um link diferente para cada empresa (?de=nome-da-empresa).
-    <script data-goatcounter="https://SEU-CODIGO.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-  -->
+  <!-- Estatísticas de visita sem cookies e sem IP (GoatCounter) -->
+  <script data-goatcounter="https://wagnergomes.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -95,7 +91,7 @@
         <header class="secao__cabeca">
           <p class="secao__num">01</p>
           <h2 id="t-resultados">Resultado medido, não estimado</h2>
-          <p class="secao__sub">Números da Central W em 65 dias de produção, apurados pelo próprio sistema a partir dos dados do ERP (dezembro de 2026). Valores arredondados.</p>
+          <p class="secao__sub">A <b>Central W</b> é a plataforma de gestão que criei para o <b>Vale do Pará</b>, rede de materiais de construção com 11 lojas no Rio Grande do Norte. Ela unifica 3 ERPs que não se comunicavam e é usada todos os dias, da diretoria aos vendedores. Abaixo, os números dos primeiros 65 dias em produção, apurados pelo próprio sistema a partir dos dados do ERP (dezembro de 2026). Valores arredondados.</p>
         </header>
 
         <div class="kpis">
@@ -155,7 +151,7 @@
             <div>
               <p class="caso__tag">Plataforma de gestão · Web + app (PWA)</p>
               <h3 id="t-centralw">Central W</h3>
-              <p class="caso__resumo">Plataforma que unificou dados de 3 ERPs isolados e virou a ferramenta diária da diretoria, de compras, do financeiro, dos gerentes e dos vendedores.</p>
+              <p class="caso__resumo">Plataforma de gestão do Vale do Pará, web e app no celular. Unificou os dados de 3 ERPs isolados e virou a ferramenta diária da diretoria, de compras, do financeiro, dos gerentes e dos vendedores das 11 lojas.</p>
             </div>
             <ul class="caso__metricas" aria-label="Escala">
               <li><strong>~40 mil</strong><span>linhas de código</span></li>
@@ -214,7 +210,7 @@
               <li><strong>100%</strong><span>local, sem internet</span></li>
               <li><strong>R$ 0</strong><span>por pergunta</span></li>
               <li><strong>9</strong><span>áreas de negócio</span></li>
-              <li><strong>~1 semana</strong><span>do zero à demo para o dono</span></li>
+              <li><strong>4 modelos</strong><span>testados antes de definir o hardware</span></li>
             </ul>
           </div>
 
@@ -231,6 +227,7 @@
             <div class="caso__bloco">
               <h4>Engenharia por trás</h4>
               <ul class="lista">
+                <li>Conduzi o ciclo completo: pesquisa de modelos e custos, especificação das peças do servidor, aprovação com a diretoria e testes no servidor oficial</li>
                 <li>Comparativo de 4 modelos (Qwen3 4B, 8B, 14B e Gemma3 12B) por latência, tokens/s e acerto, que embasou a compra de hardware</li>
                 <li>Herda as permissões de cada usuário: ninguém vê pela IA o que não vê na tela</li>
                 <li>Auditoria de toda pergunta, fila com prioridade para a diretoria e limite por usuário</li>
@@ -455,7 +452,7 @@
           <article class="pilar">
             <span class="pilar__icone" aria-hidden="true">◆</span>
             <h3>Desenvolvimento com agentes de IA</h3>
-            <p>Monto e oriento agentes de IA especializados (SQL do ERP, banco legado, back-end e front-end) e reviso o que eles produzem. É isso que permite entregar 13 módulos em semanas, e não em trimestres.</p>
+            <p>Crio agentes de IA no Claude e no Gemini, especializados em SQL do ERP, banco legado, back-end e front-end. Eles trocam contexto entre si, um revisa o trabalho do outro e as instruções são refinadas a cada ciclo. Eu defino a arquitetura e aprovo o resultado. É isso que permite entregar 13 módulos em semanas, e não em trimestres.</p>
           </article>
           <article class="pilar">
             <span class="pilar__icone" aria-hidden="true">◆</span>
@@ -554,19 +551,19 @@
         <div class="stack">
           <div class="stack__grupo">
             <h3>Linguagens</h3>
-            <p>JavaScript · Node.js · Python · SQL (Oracle, Firebird, SQLite) · HTML · CSS · PowerShell · .NET</p>
+            <p>JavaScript · TypeScript · Node.js · Python · PHP · C#/.NET · Java · SQL · HTML · CSS · PowerShell · Bash</p>
           </div>
           <div class="stack__grupo">
             <h3>Back-end e integração</h3>
             <p>APIs REST · Express · Webhooks · ETL com n8n · Integração de ERPs · Sistemas legados · Autenticação e RBAC</p>
           </div>
           <div class="stack__grupo">
-            <h3>Dados</h3>
-            <p>Modelagem SQL e NoSQL · Consultas analíticas · Deduplicação e reconciliação · Histórico e indicadores · BI</p>
+            <h3>Bancos de dados</h3>
+            <p>Oracle (SQL e PL/SQL) · SQL Server (T-SQL) · PostgreSQL · MySQL · MariaDB · SQLite · Firebird · MongoDB · Modelagem relacional e NoSQL · Consultas analíticas · Reconciliação de dados · BI</p>
           </div>
           <div class="stack__grupo">
             <h3>Inteligência artificial</h3>
-            <p>LLMs locais (Ollama, Qwen, Gemma) · Speech-to-text (whisper.cpp) · Guardrails · Engenharia de prompt · Agentes de IA para desenvolvimento</p>
+            <p>LLMs locais (Ollama, Qwen, Gemma) · Claude · Gemini · Sistemas multiagentes · Speech-to-text (whisper.cpp) · Guardrails · Engenharia de prompt</p>
           </div>
           <div class="stack__grupo">
             <h3>Infra, nuvem e segurança</h3>
@@ -588,9 +585,11 @@
         <p class="contato__texto">Busco uma posição de <b>Tech Lead</b> ou <b>Desenvolvedor Sênior</b> em que eu possa definir a arquitetura, liderar pessoas e continuar construindo. Se o seu time precisa de alguém que entenda o negócio e entregue do zero, vou gostar de ouvir.</p>
         <div class="contato__links" id="contato-links">
           <a class="botao botao--primario" data-contato="email" href="#">Enviar e-mail</a>
+          <a class="botao botao--fantasma" data-contato="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
           <a class="botao botao--fantasma" data-contato="linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
           <a class="botao botao--fantasma" data-contato="github" href="#" target="_blank" rel="noopener">GitHub</a>
         </div>
+        <p class="contato__fone">WhatsApp: <a href="https://wa.me/5584994293473" target="_blank" rel="noopener">+55 (84) 99429-3473</a></p>
         <p class="contato__local">Natal, Rio Grande do Norte · aberto a remoto e híbrido, no Brasil e no exterior</p>
       </div>
     </section>

@@ -4,6 +4,7 @@
 const CONTATO = {
   email: 'wagner.devsenior@gmail.com',
   linkedin: 'https://www.linkedin.com/in/wagnergomessilva/',
+  whatsapp: '5584994293473',
   github: ''
 };
 
@@ -15,7 +16,9 @@ const CONTATO = {
     var tipo = a.getAttribute('data-contato');
     var valor = CONTATO[tipo];
     if (!valor) { a.remove(); return; }
-    a.href = tipo === 'email' ? 'mailto:' + valor : valor;
+    if (tipo === 'email') a.href = 'mailto:' + valor;
+    else if (tipo === 'whatsapp') a.href = 'https://wa.me/' + valor + '?text=' + encodeURIComponent('Olá, Wagner! Vi seu portfólio e gostaria de conversar.');
+    else a.href = valor;
   });
 
   var ano = document.getElementById('ano');
