@@ -39,23 +39,30 @@ Portfólio profissional com os projetos que concebi, arquitetei e desenvolvi de 
 
 ## Estrutura
 
+```
 ├── index.html            # página única
 ├── assets/
 │   ├── css/style.css     # tema, layout responsivo e impressão
 │   ├── js/main.js        # menu, animações e contatos
 │   └── img/favicon.svg
 └── .nojekyll
+```
 
 ## Rodar localmente
 
-(```bash)
+```bash
 git clone https://github.com/wagner-go/wagner-go.github.io.git
 cd wagner-go.github.io
 python -m http.server 8000
-# abra http://localhost:8000
+```
 
-Contato
-LinkedIn: linkedin.com/in/wagnergomessilva
-E-mail: disponível na seção Contato do site
+Depois, abra `http://localhost:8000` no navegador.
+
+## Contato
+
+- **LinkedIn:** [linkedin.com/in/wagnergomessilva](https://www.linkedin.com/in/wagnergomessilva/)
+- **E-mail:** disponível na seção [Contato](https://wagner-go.github.io/#contato) do site
+
+---
 
 © 2026 Wagner Gomes. O conteúdo e os textos deste portfólio são pessoais. O código do site pode ser usado como referência.
