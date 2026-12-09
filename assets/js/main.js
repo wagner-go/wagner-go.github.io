@@ -2,7 +2,7 @@
    Para trocar os contatos, edite só o objeto CONTATO abaixo.
    Link vazio = o botão some. */
 const CONTATO = {
-  email: 'wagner.devsenior@gmail.com',
+  email: 'wagnergomes7@hotmail.com',
   linkedin: 'https://www.linkedin.com/in/wagnergomessilva/',
   whatsapp: '5584994293473',
   github: ''
