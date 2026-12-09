@@ -78,6 +78,8 @@ ul, ol { margin: 0; padding: 0; }
   text-decoration: none; transition: color .2s, background .2s;
 }
 .menu__lista a:hover, .menu__lista a.ativo { color: var(--texto); background: var(--superficie); }
+.menu__lista a.menu__idioma { font-family: var(--mono); font-size: 12.5px; letter-spacing: .04em; border: 1px solid var(--borda-forte); margin-left: 4px; }
+.menu__lista a.menu__idioma:hover { border-color: var(--acento-borda); color: var(--acento); background: transparent; }
 .menu__lista a.menu__cta { color: #06120d; background: var(--acento); font-weight: 600; margin-left: 6px; }
 .menu__lista a.menu__cta:hover { background: var(--acento-2); }
 .menu__botao { display: none; }

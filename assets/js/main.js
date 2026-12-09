@@ -11,13 +11,20 @@ const CONTATO = {
 (function () {
   'use strict';
 
+  var EN = (document.documentElement.lang || '').indexOf('en') === 0;
+
+  // ---------- Troca de idioma: leva junto a seção atual ----------
+  document.querySelectorAll('.menu__idioma').forEach(function (a) {
+    a.addEventListener('click', function () { if (location.hash) a.href = a.getAttribute('href').split('#')[0] + location.hash; });
+  });
+
   // ---------- Contatos ----------
   document.querySelectorAll('[data-contato]').forEach(function (a) {
     var tipo = a.getAttribute('data-contato');
     var valor = CONTATO[tipo];
     if (!valor) { a.remove(); return; }
     if (tipo === 'email') a.href = 'mailto:' + valor;
-    else if (tipo === 'whatsapp') a.href = 'https://wa.me/' + valor + '?text=' + encodeURIComponent('Olá, Wagner! Vi seu portfólio e gostaria de conversar.');
+    else if (tipo === 'whatsapp') a.href = 'https://wa.me/' + valor + '?text=' + encodeURIComponent(EN ? "Hi Wagner! I saw your portfolio and I'd like to talk." : 'Olá, Wagner! Vi seu portfólio e gostaria de conversar.');
     else a.href = valor;
   });
 
@@ -76,7 +83,7 @@ const CONTATO = {
   var contadores = document.querySelectorAll('[data-contar]');
   if (!semMovimento && 'IntersectionObserver' in window && contadores.length) {
     var formatar = function (n, dec) {
-      return n.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+      return n.toLocaleString(EN ? 'en-US' : 'pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
     };
     var animar = function (el) {
       var alvo = parseFloat(el.getAttribute('data-contar'));
