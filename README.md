@@ -41,7 +41,9 @@ Portfólio profissional com os projetos que concebi, arquitetei e desenvolvi de 
 ## Estrutura
 
 ```
-├── index.html            # página única
+├── index.html            # versão em português
+├── en/
+│   └── index.html        # versão em inglês
 ├── assets/
 │   ├── css/style.css     # tema, layout responsivo e impressão
 │   ├── js/main.js        # menu, animações, contatos e idioma
