@@ -1,10 +1,10 @@
 # Wagner Gomes · Tech Lead e Desenvolvedor Full Stack Sênior
 
-**🔗 Acesse: [wagner-go.github.io](https://wagner-go.github.io)**
+**🔗 Acesse: [wagner-go.github.io](https://wagner-go.github.io)** · **🌎 English: [wagner-go.github.io/en](https://wagner-go.github.io/en/)**
 
 Portfólio profissional com os projetos que concebi, arquitetei e desenvolvi de ponta a ponta. O destaque é a **Central W**, uma plataforma de gestão que unificou 3 ERPs isolados da mesma empresa. Ao lado dela está o **ValeIA**, um assistente de IA corporativa que roda 100% dentro da empresa, por texto e por voz.
 
-> *Tech Lead and Senior Full Stack Developer based in Natal, Brazil. Open to remote and hybrid roles, in Brazil and abroad.*
+> *Tech Lead and Senior Full Stack Developer based in Natal, Brazil. Open to remote and hybrid roles, in Brazil and abroad. [Read the portfolio in English →](https://wagner-go.github.io/en/)*
 
 ---
 
@@ -31,6 +31,7 @@ Portfólio profissional com os projetos que concebi, arquitetei e desenvolvi de 
 ## Como este site foi feito
 
 - **HTML, CSS e JavaScript puros**: sem framework, sem etapa de build e sem dependências.
+- **Bilíngue**: português e inglês (`/en/`), com um botão PT | EN que mantém a seção atual e marcação `hreflang` para os buscadores.
 - **Responsivo**: pensado primeiro para o celular e testado em Chromium e WebKit (Safari).
 - **Acessível**: HTML semântico, atributos ARIA, link para pular ao conteúdo, navegação por teclado e respeito a `prefers-reduced-motion`.
 - **Diagrama de arquitetura em SVG** escrito à mão, nítido em qualquer tela.
@@ -43,7 +44,7 @@ Portfólio profissional com os projetos que concebi, arquitetei e desenvolvi de 
 ├── index.html            # página única
 ├── assets/
 │   ├── css/style.css     # tema, layout responsivo e impressão
-│   ├── js/main.js        # menu, animações e contatos
+│   ├── js/main.js        # menu, animações, contatos e idioma
 │   └── img/favicon.svg
 └── .nojekyll
 ```
@@ -56,7 +57,7 @@ cd wagner-go.github.io
 python -m http.server 8000
 ```
 
-Depois, abra `http://localhost:8000` no navegador.
+Depois, abra `http://localhost:8000` no navegador (ou `http://localhost:8000/en/` para a versão em inglês).
 
 ## Contato
 
