@@ -64,7 +64,7 @@ Depois, abra `http://localhost:8000` no navegador (ou `http://localhost:8000/en/
 ## Contato
 
 - **LinkedIn:** [linkedin.com/in/wagnergomessilva](https://www.linkedin.com/in/wagnergomessilva/)
-- **E-mail:** wagnergomes.gerente@gmail.com
+- **E-mail:** wagnergomes7@hotmail.com
 
 ---
 
