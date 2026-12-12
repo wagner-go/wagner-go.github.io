@@ -57,18 +57,19 @@
           <p class="eyebrow">Tech Lead · Senior Full Stack Developer · Natal, Brazil</p>
           <h1>Technical leadership from business problem <em>to product in production.</em></h1>
           <p class="hero__lead">
-            I define the architecture, write the code and own the outcome, from the conversation with the CEO to a system people use every day.
-            I integrate legacy ERPs, build AI that runs inside the company and measure impact in real money.
+            I define the architecture, write the code and own the outcome: from discovery with the CEO to deployment and production operations.
+            I integrate legacy ERPs, build on-premise generative AI and measure the business impact of software in real money.
           </p>
           <div class="hero__acoes">
             <a class="botao botao--primario" href="#projetos">View projects</a>
             <a class="botao botao--fantasma" href="#contato">Get in touch</a>
           </div>
           <ul class="hero__selos" aria-label="Highlights">
-            <li>Systems architecture and integration</li>
-            <li>On-premise AI (LLM and voice)</li>
-            <li>Products in production</li>
-            <li>Bridge to the executive team</li>
+            <li>Software architecture</li>
+            <li>Systems integration and ETL</li>
+            <li>On-premise generative AI</li>
+            <li>End-to-end ownership</li>
+            <li>Stakeholder management</li>
           </ul>
         </div>
 
@@ -153,9 +154,9 @@
         <article class="caso" aria-labelledby="t-centralw">
           <div class="caso__topo">
             <div>
-              <p class="caso__tag">Management platform · Web + mobile app (PWA)</p>
+              <p class="caso__tag">Data and management platform · Full stack · Web + PWA</p>
               <h3 id="t-centralw">Central W</h3>
-              <p class="caso__resumo">Vale do Pará's management platform, on the web and on mobile. It unified data from 3 isolated ERPs and became the daily tool for the executive team, purchasing, finance, store managers and salespeople across 11 stores.</p>
+              <p class="caso__resumo">Vale do Pará's internal management platform, on the web and as a mobile PWA. It consolidated data from 3 isolated ERPs into a single source of truth and became the daily tool for the executive team, purchasing, finance, store managers and salespeople across 11 stores.</p>
             </div>
             <ul class="caso__metricas" aria-label="Scale">
               <li><strong>~40K</strong><span>lines of code</span></li>
@@ -173,10 +174,10 @@
             <div class="caso__bloco">
               <h4>What I did</h4>
               <ul class="lista">
-                <li>Gathered business rules directly with the CEO, the director and each department head</li>
-                <li>Designed the integration architecture (ETL, key-authenticated webhooks, read-only access to the legacy system)</li>
-                <li>Built the back end, the front end and the installable app for iPhone and Android</li>
-                <li>Deployed and maintain it on a dedicated server, with automated backups and staging validation before every release</li>
+                <li>Ran discovery and requirements gathering directly with the CEO, the director and each department head, and turned it into a roadmap and backlog</li>
+                <li>Designed the integration architecture: ETL pipelines with incremental loads and idempotent upserts, API-key-authenticated webhooks and read-only access to source databases (least privilege)</li>
+                <li>Built the REST API (Node.js and Express), the front end and the installable PWA for iPhone and Android, with Web Push and a service worker</li>
+                <li>Own deployment and operations on a dedicated server (nginx as reverse proxy and PM2), with automated backups, secrets in environment variables and staging validation before every release</li>
               </ul>
             </div>
           </div>
@@ -193,12 +194,12 @@
             <li><b>Supplier returns</b>Credits receivable from suppliers, prioritized by age and value</li>
             <li><b>Inventory holds</b>Blocked inventory by brand, with an owner and a priority</li>
             <li><b>Notifications</b>Scheduled, segmented push with dynamic messages and read receipts</li>
-            <li><b>Analytics</b>Results dashboard of the platform itself for the executive team</li>
-            <li><b>Administration</b>Access control by area, department, cost center and store</li>
+            <li><b>Analytics</b>KPI dashboard of the platform itself for the executive team</li>
+            <li><b>Administration</b>Role-based access control (RBAC) by area, department, cost center and store, with an audit trail</li>
           </ul>
 
           <div class="caso__stack" aria-label="Technologies">
-            <span>Node.js</span><span>Express</span><span>SQLite</span><span>JavaScript</span><span>Oracle SQL</span><span>Firebird</span><span>n8n</span><span>PWA</span><span>Web Push</span><span>nginx</span><span>PM2</span><span>Cloudflare</span>
+            <span>Node.js</span><span>Express</span><span>REST API</span><span>SQLite</span><span>JavaScript</span><span>Oracle SQL</span><span>Firebird</span><span>n8n</span><span>PWA</span><span>Web Push</span><span>RBAC</span><span>nginx</span><span>PM2</span><span>Cloudflare</span>
           </div>
         </article>
 
@@ -206,7 +207,7 @@
         <article class="caso caso--ia" aria-labelledby="t-valeia">
           <div class="caso__topo">
             <div>
-              <p class="caso__tag">On-premise generative AI · Text and voice</p>
+              <p class="caso__tag">On-premise generative AI · LLM + speech-to-text</p>
               <h3 id="t-valeia">ValeIA</h3>
               <p class="caso__resumo">An enterprise AI assistant that runs entirely inside the company: the director asks by text or voice and gets the number, the table and the chart, with no data ever leaving for the internet.</p>
             </div>
@@ -222,9 +223,9 @@
             <div class="caso__bloco">
               <h4>Architecture decisions</h4>
               <ul class="lista">
-                <li><b>The model interprets, the code calculates.</b> The LLM only classifies the intent of the question. Numbers come from parameterized queries, the same ones behind the dashboards.</li>
-                <li><b>Against hallucinations:</b> every generated sentence is checked; any number not present in the data is discarded.</li>
-                <li><b>Real isolation:</b> engine bound to localhost, per-program firewall rules and DNS blocking, with an automated test proving there is no outbound traffic.</li>
+                <li><b>The model interprets, the code calculates.</b> The LLM only does intent classification. Numbers come from parameterized queries, the same ones behind the dashboards.</li>
+                <li><b>Hallucination mitigation:</b> every generated sentence is validated against the data; any number not present in the query result is discarded.</li>
+                <li><b>Network isolation:</b> engine bound to localhost, egress blocked by firewall and DNS, with an automated test proving there is no outbound traffic.</li>
                 <li><b>On-premise voice:</b> transcription with whisper.cpp on the server itself; audio is deleted right after.</li>
               </ul>
             </div>
@@ -233,10 +234,10 @@
               <ul class="lista">
                 <li>Led the full cycle: model and cost research, server hardware specification, approval with the executive team and testing on the production server</li>
                 <li>Benchmark of 4 models (Qwen3 4B, 8B, 14B and Gemma3 12B) on latency, tokens/s and accuracy, which backed the hardware purchase</li>
-                <li>Inherits each user's permissions: nobody sees through the AI what they can't see on screen</li>
+                <li>Inherits each user's RBAC permissions: nobody sees through the AI what they can't see on screen</li>
                 <li>Audit log of every question, a priority queue for the executive team and per-user rate limits</li>
                 <li>Human-in-the-loop improvement cycle: approved answers become examples and are served instantly</li>
-                <li>Regression suites with real cases before every release</li>
+                <li>Regression test suites with real cases before every release</li>
               </ul>
             </div>
           </div>
@@ -254,7 +255,7 @@
           </article>
           <article class="mini">
             <h3>ERP data layer</h3>
-            <p>35+ SQL queries validated against the ERP screens (sales, returns, expenses, inventory, margin, cash flow) and 10 scheduled ETL workflows. I'm one of only 2 people in the company with access to the ERP database.</p>
+            <p>35+ SQL queries validated against the ERP screens (sales, returns, expenses, inventory, margin, cash flow) and 10 scheduled ETL pipelines. I'm one of only 2 people in the company with access to the ERP database.</p>
           </article>
           <article class="mini">
             <h3>Earlier: financial automation</h3>
@@ -274,7 +275,7 @@
         <header class="secao__cabeca">
           <p class="secao__num">03</p>
           <h2 id="t-arq">Integration and data architecture</h2>
-          <p class="secao__sub">A simplified view of how data leaves the source systems and reaches the people who make decisions.</p>
+          <p class="secao__sub">A high-level view of the data flow, from source systems (ERPs and APIs) to decision makers.</p>
         </header>
 
         <figure class="diagrama">
@@ -318,7 +319,7 @@
               <text x="580" y="156" class="dg-s">180+ endpoints · 36 webhooks</text>
               <text x="580" y="180" class="dg-s">RBAC by area, team and store</text>
               <text x="580" y="204" class="dg-s">helmet · rate limit · bcrypt</text>
-              <text x="580" y="228" class="dg-s">business rules and history</text>
+              <text x="580" y="228" class="dg-s">business rules · audit trail</text>
               <text x="580" y="252" class="dg-s">scheduled, segmented push</text>
               <text x="580" y="276" class="dg-s">automated backups</text>
               <text x="580" y="336" class="dg-m">nginx · PM2 · dedicated server</text>
@@ -350,7 +351,7 @@
             <path class="dg-l" d="M800 318 H838" marker-end="url(#seta)"/>
             <text x="700" y="386" class="dg-m">queries with the asker's permissions</text>
           </svg>
-          <figcaption>Three ERPs from the same company, previously isolated, now feed a single database. Nothing is written back to the ERPs: the platform only reads. Database credentials stay on the server, and each person's access is defined by area, department, cost center and store.</figcaption>
+          <figcaption>Three ERPs from the same company, previously isolated, now feed a single database. Nothing is written back to the ERPs: the platform only reads, using read-only users (principle of least privilege). Credentials live in environment variables on the server, and each person's access is defined by area, department, cost center and store.</figcaption>
         </figure>
       </div>
     </section>
@@ -366,7 +367,7 @@
 
         <div class="decisoes">
           <article class="decisao">
-            <p class="decisao__tag">Integration</p>
+            <p class="decisao__tag">Integration · Legacy</p>
             <h3>A legacy ERP with no connector</h3>
             <dl>
               <dt>Context</dt><dd>Sales incentive data lived in a legacy ERP on Firebird 1.5, with no driver available in the ETL tool.</dd>
@@ -396,22 +397,22 @@
           </article>
 
           <article class="decisao">
-            <p class="decisao__tag">Governance</p>
+            <p class="decisao__tag">Data governance</p>
             <h3>Mismatched sales bonuses</h3>
             <dl>
               <dt>Context</dt><dd>The bonus shown in the app didn't match the source system for some salespeople.</dd>
-              <dt>Decision</dt><dd>I hid the affected months until I was certain, traced it order by order and automatically reprocessed orders reopened after month-end close.</dd>
+              <dt>Decision</dt><dd>I took the affected months offline behind a feature flag, ran a root cause analysis order by order and built an automatic backfill for orders reopened after month-end close.</dd>
               <dt>Outcome</dt><dd>The root cause was in the vendor's ERP logic, which the vendor fixed. The numbers went back live, validated by the person in charge of the incentives.</dd>
             </dl>
           </article>
 
           <article class="decisao">
-            <p class="decisao__tag">Performance</p>
+            <p class="decisao__tag">Performance · ETL</p>
             <h3>A 9-minute query breaking the load</h3>
             <dl>
               <dt>Context</dt><dd>The cash flow load took more than 9 minutes and hit the timeout of both the ETL tool and the proxy.</dd>
-              <dt>Decision</dt><dd>Incremental loading by date window and an ingestion route built for large payloads.</dd>
-              <dt>Outcome</dt><dd>Stable updates within the time limit, without blocking the other loads.</dd>
+              <dt>Decision</dt><dd>Incremental loading by date window and an ingestion endpoint built for large payloads.</dd>
+              <dt>Outcome</dt><dd>Stable updates within the timeout, without blocking the other pipelines.</dd>
             </dl>
           </article>
 
@@ -434,33 +435,33 @@
         <header class="secao__cabeca">
           <p class="secao__num">05</p>
           <h2 id="t-lid">Technical leadership</h2>
-          <p class="secao__sub">Technical leadership means making sound decisions, aligning people and delivering. I also write the code.</p>
+          <p class="secao__sub">Technical leadership means making sound architecture decisions, aligning stakeholders and delivering. I also write the code.</p>
         </header>
 
         <div class="lideranca">
           <article class="pilar">
             <h3>Close to the CEO and leadership</h3>
-            <p>I work directly with the CEO and the director: we discuss new technologies, what is worth adopting and in what order. I turn strategy into a roadmap and report results with numbers.</p>
+            <p>I work directly with the CEO and the director: we discuss new technologies, what is worth adopting and in what order. I turn strategy into a technical roadmap, prioritize the backlog and report results with metrics.</p>
           </article>
           <article class="pilar">
             <h3>Cross-functional leadership</h3>
-            <p>I drive requests from Purchasing, Finance, Sales and store management: with each area I define the processes, the owners and the routines their teams run through the tools I build.</p>
+            <p>I drive requests from Purchasing, Finance, Sales and store management: I gather requirements and, with each area, define the processes, the owners and the routines their teams run through the tools I build.</p>
           </article>
           <article class="pilar">
-            <h3>Owner of the architecture and the code</h3>
-            <p>I conceived, designed and built Central W and ValeIA on my own. Every module has a documented integration contract and a deployment guide, written so a team can take over.</p>
+            <h3>Ownership of architecture and code</h3>
+            <p>I conceived, designed and built Central W and ValeIA on my own. Every module has a documented integration contract and deployment guide, written to onboard a team.</p>
           </article>
           <article class="pilar">
             <h3>AI-agent-driven development</h3>
-            <p>I build AI agents on Claude and Gemini, specialized in ERP SQL, the legacy database, back end and front end. They share context, review each other's work and their instructions are refined every cycle. I define the architecture and approve the result. That is how 13 modules shipped in weeks, not quarters.</p>
+            <p>I build AI agents on Claude and Gemini, specialized in ERP SQL, the legacy database, back end and front end. They share context, code-review each other's work and their instructions are refined every cycle. I define the architecture and approve the result. That is how 13 modules shipped in weeks, not quarters.</p>
           </article>
           <article class="pilar">
             <h3>Reliable data before pretty data</h3>
-            <p>I'm one of only 2 people in the company with access to the ERP database. Every number is checked against the source system before it reaches a screen, and questionable data is taken down until it's fixed.</p>
+            <p>I'm one of only 2 people in the company with access to the ERP database. Every number is reconciled with the source system before it reaches production, and questionable data is taken down until it's fixed.</p>
           </article>
           <article class="pilar">
             <h3>People and training</h3>
-            <p>As a Training Lead at Teleperformance, I took new-hire classes from day one to live customer service and standardized the team's quality. Today I train the users of every new module.</p>
+            <p>As a Training Lead at Teleperformance, I took new-hire classes from day one to live customer service and standardized the team's quality. Today I run onboarding and training for the users of every new module.</p>
           </article>
         </div>
       </div>
@@ -479,7 +480,7 @@
             <li class="linha__item linha__item--atual">
               <p class="linha__data">Jun 2026 · present</p>
               <h3>Development Lead <span>· Vale do Pará</span></h3>
-              <p>Responsible for architecture, full stack development and integrating the ERPs with every department. Built Central W and ValeIA and report directly to the CEO and the director.</p>
+              <p>Responsible for software architecture, full stack development, data engineering and integrating the ERPs with every department. Built Central W and ValeIA from discovery to deployment, reporting directly to the CEO and the director.</p>
             </li>
             <li class="linha__item linha__item--atual">
               <p class="linha__data">in parallel · present</p>
@@ -552,24 +553,36 @@
             <p>JavaScript · TypeScript · Node.js · Python · PHP · C#/.NET · Java · SQL · HTML · CSS · PowerShell · Bash</p>
           </div>
           <div class="stack__grupo">
-            <h3>Back end and integration</h3>
-            <p>REST APIs · Express · Webhooks · ETL with n8n · ERP integration · Legacy systems · Authentication and RBAC</p>
+            <h3>Back end and APIs</h3>
+            <p>Node.js · Express · REST APIs · Webhooks · Authentication and sessions · RBAC · Scheduled jobs · Web Push</p>
           </div>
           <div class="stack__grupo">
             <h3>Databases</h3>
-            <p>Oracle (SQL and PL/SQL) · SQL Server (T-SQL) · PostgreSQL · MySQL · MariaDB · SQLite · Firebird · MongoDB · Relational and NoSQL modeling · Analytical queries · Data reconciliation · BI</p>
+            <p>Oracle (SQL and PL/SQL) · SQL Server (T-SQL) · PostgreSQL · MySQL · MariaDB · SQLite · Firebird · MongoDB · Relational and NoSQL modeling · Indexing and query optimization</p>
+          </div>
+          <div class="stack__grupo">
+            <h3>Data engineering</h3>
+            <p>ETL and pipelines (n8n) · Incremental loads · Idempotent upserts · ERP and legacy system integration · Data reconciliation · Data quality · BI and KPIs</p>
           </div>
           <div class="stack__grupo">
             <h3>Artificial intelligence</h3>
-            <p>Local LLMs (Ollama, Qwen, Gemma) · Claude · Gemini · Multi-agent systems · Speech-to-text (whisper.cpp) · Guardrails · Prompt engineering</p>
+            <p>Local LLMs (Ollama, Qwen, Gemma) · Claude · Gemini · Multi-agent systems · Speech-to-text (whisper.cpp) · Intent classification · Guardrails · Prompt engineering · Model benchmarking</p>
           </div>
           <div class="stack__grupo">
-            <h3>Infrastructure, cloud and security</h3>
-            <p>AWS · GCP · Docker · Windows Server · nginx · PM2 · Monitoring and logging · Git and GitHub · Cloudflare · Firewall · Rate limiting · LGPD (Brazil's GDPR) · Backups</p>
+            <h3>Infrastructure, cloud and DevOps</h3>
+            <p>AWS · GCP · Docker · Windows Server · nginx (reverse proxy) · PM2 · Cloudflare · Monitoring and logging · Backup and recovery · Git and GitHub</p>
           </div>
           <div class="stack__grupo">
-            <h3>Product and front end</h3>
-            <p>PWA (iPhone and Android) · Web Push · Mobile first · WordPress · Technical and local SEO · Paid traffic · Data UX</p>
+            <h3>Security and compliance</h3>
+            <p>Password hashing (bcrypt) · Security headers (helmet) · Rate limiting · Firewall and egress control · Secrets management · Principle of least privilege · Audit trail · LGPD (Brazil's GDPR)</p>
+          </div>
+          <div class="stack__grupo">
+            <h3>Front end and product</h3>
+            <p>PWA (iPhone and Android) · Service Worker · Mobile first · Data UX · WordPress · Technical and local SEO · Paid traffic</p>
+          </div>
+          <div class="stack__grupo">
+            <h3>Engineering practices</h3>
+            <p>Software architecture · API design · Code review · Regression testing · Staging environment · Feature flags · Root cause analysis · Technical documentation · Roadmap and prioritization</p>
           </div>
         </div>
       </div>
@@ -580,7 +593,7 @@
       <div class="container contato__inner">
         <p class="secao__num">08</p>
         <h2 id="t-contato">Open to new challenges</h2>
-        <p class="contato__texto">I'm looking for a <b>Tech Lead</b> or <b>Senior Developer</b> role where I can shape the architecture, lead people and keep building. If your team needs someone who understands the business and can deliver from scratch, I'd love to hear from you.</p>
+        <p class="contato__texto">I'm looking for a <b>Tech Lead</b> or <b>Senior Developer</b> role where I can own the architecture, lead people and keep building. If your team needs someone who understands the business and delivers from discovery to deployment, I'd love to talk.</p>
         <div class="contato__links" id="contato-links">
           <a class="botao botao--primario" data-contato="email" href="#">Send an email</a>
           <a class="botao botao--fantasma" data-contato="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
