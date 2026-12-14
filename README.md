@@ -47,7 +47,7 @@ Portfólio profissional com os projetos que concebi, arquitetei e desenvolvi de 
 ├── assets/
 │   ├── css/style.css     # tema, layout responsivo e impressão
 │   ├── js/main.js        # menu, animações, contatos e idioma
-│   └── img/favicon.svg
+│   └── img/favicon-w.svg
 └── .nojekyll
 ```
 
